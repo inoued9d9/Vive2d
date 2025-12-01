@@ -1,0 +1,59 @@
+﻿<!-- Views/MainWindow.xaml -->
+<Window x:Class="Vive2D.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Vive2D - Main"
+        Width="1920" Height="1080"
+        WindowStartupLocation="Manual"
+        Background="{Binding BackgroundBrush}">
+    <Viewbox>
+        <Grid Width="1920" Height="1080">
+            <Grid Width="720" Height="720" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Image Stretch="Uniform" Visibility="{Binding Image1Visibility}"
+           Source="pack://siteoforigin:,,,/image/1.png">
+                    <Image.RenderTransform>
+                        <TransformGroup>
+                            <TranslateTransform Y="{Binding ImageOffsetY}"/>
+                        </TransformGroup>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image Stretch="Uniform" Visibility="{Binding Image2Visibility}"
+           Source="pack://siteoforigin:,,,/image/2.png">
+                    <Image.RenderTransform>
+                        <TransformGroup>
+                            <TranslateTransform Y="{Binding ImageOffsetY}"/>
+                        </TransformGroup>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image Stretch="Uniform" Visibility="{Binding Image3Visibility}"
+           Source="pack://siteoforigin:,,,/image/3.png">
+                    <Image.RenderTransform>
+                        <TransformGroup>
+                            <TranslateTransform Y="{Binding ImageOffsetY}"/>
+                        </TransformGroup>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image Stretch="Uniform" Visibility="{Binding Image4Visibility}"
+           Source="pack://siteoforigin:,,,/image/4.png">
+                    <Image.RenderTransform>
+                        <TransformGroup>
+                            <TranslateTransform Y="{Binding ImageOffsetY}"/>
+                        </TransformGroup>
+                    </Image.RenderTransform>
+                </Image>
+
+                <Image Stretch="Uniform" Visibility="{Binding Image5Visibility}"
+                       Source="pack://siteoforigin:,,,/image/5.png">
+                    <Image.RenderTransform>
+                        <TransformGroup>
+                            <TranslateTransform Y="{Binding ImageOffsetY}"/>
+                        </TransformGroup>
+                    </Image.RenderTransform>
+                </Image>
+            </Grid>
+        </Grid>
+    </Viewbox>
+</Window>

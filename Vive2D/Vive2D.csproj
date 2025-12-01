@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<OutputType>WinExe</OutputType>
+		<TargetFramework>net8.0-windows</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<UseWPF>true</UseWPF>
+		<ApplicationIcon>icon5.ico</ApplicationIcon>
+		<Version>0.1.0</Version>
+		<FileVersion>0.1.0.0</FileVersion>
+		<AssemblyVersion>0.1.0.0</AssemblyVersion>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Resource Include="AssemblyInfo.cs" />
+		<Resource Include="icon5.ico" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+		<PackageReference Include="NAudio" Version="2.2.1" />
+	</ItemGroup>
+
+	<!-- ★ 画像は Resource ではなく Content として、exe 隣の image\ に出力 -->
+	<ItemGroup>
+		<!-- もし過去に Resource 指定されていたら念のため外す（任意） -->
+		<Resource Remove="Views\image\**\*" />
+		<None Remove="Views\image\**\*" />
+
+		<Content Include="Views\image\**\*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+			<CopyToPublishDirectory>Always</CopyToPublishDirectory>
+			<!-- 出力先（exe と同階層の image\ 配下） -->
+			<TargetPath>image\%(RecursiveDir)%(Filename)%(Extension)</TargetPath>
+		</Content>
+	</ItemGroup>
+	<ItemGroup>
+	  <Compile Remove="AssemblyInfo.cs" />
+	</ItemGroup>
+</Project>
