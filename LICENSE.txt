@@ -1,28 +1,21 @@
-Vive2D End User License Agreement (EULA)
-Copyright (c) 2025 Inoue D
+MIT License
 
-1. 使用許諾
-  本ソフトウェア（以下「本ソフト」）は、購入者/入手者が自身のPC上で利用することを許諾します。
+Copyright (c) 2025 inoued9d9
 
-2. 禁止事項
-  (1) 本ソフトの再配布、再販売、貸与、譲渡
-  (2) 画像・音声など同梱アセットの無断転用
-  (3) リバースエンジニアリング、逆アセンブル、改変
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-3. 商用利用
-  可
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-4. 免責
-  本ソフトの使用により生じたいかなる損害についても、作者は一切責任を負いません。
-  本ソフトは現状有姿（AS IS）で提供され、明示黙示を問わず、いかなる保証も行いません。
-
-5. アップデート
-  作者はアップデートの提供義務を負いません。提供する場合の内容・時期は作者の裁量とします。
-
-6. 第三者コンポーネント
-  本ソフトは第三者コンポーネントを含みます。各ライセンスは ThirdPartyNotices.txt を参照してください。
-
-7. 準拠法
-  本EULAは作者の居住国の法に準拠します。
-
--- end --
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
